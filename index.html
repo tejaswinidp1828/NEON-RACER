@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUDIO - Car Racing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <header>
+        <h1>LUDIO<span>RACING</span></h1>
+        <div class="score-box">
+            SCORE: <span id="score">0</span>
+        </div>
+    </header>
+
+    <div class="game-area">
+
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+
+        <div class="overlay" id="overlay">
+            <h2 id="message">LUDIO RACING</h2>
+            <p id="description">Ready to Race?</p>
+            <button id="startBtn">START GAME</button>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <button id="leftBtn">⬅️</button>
+        <button id="rightBtn">➡️</button>
+    </div>
+
+    <p class="instructions">
+        Use LEFT / RIGHT Arrow Keys or Buttons to Drive
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
